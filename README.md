@@ -36,7 +36,8 @@ My nickname is usually `Toffe` but in some cases I might be creative or in a tea
 This repo is mainly for the CTF's but during christmas and some occastions we might see some coding challenges. I'll add them here as "writeups" even though it is not really a CTF.
 
 | **Challenge**                        | **Date** | **Placement** | **Link**                                       |
-|--------------------------------------|:--------:|:-------------:|---_--------------------------------------------|
+|--------------------------------------|:--------:|:-------------:|------------------------------------------------|
+| KnowIt Advent Calendar               | 2025/12  |     DNF       | [Link](./coding-calendars/knowit%20-%202025/)  |
 | KnowIt Advent Calendar               | 2023/12  |     DNF       | [Link](./coding-calendars/knowit%20-%202023/)  |
-| KnowIt Advent Calendar               | 2022/12  |     DNF       | [Link](./coding-calendars/knowit%20-%202022/|) |
+| KnowIt Advent Calendar               | 2022/12  |     DNF       | [Link](./coding-calendars/knowit%20-%202022/)  |
 
