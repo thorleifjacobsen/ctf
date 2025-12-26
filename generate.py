@@ -67,7 +67,7 @@ def extract_connection_info(connection_info):
     else:
         return "```\n" + connection_info.strip() + "\n```"
 
-def update_readme(ctf_name, challenges):
+def update_readme(ctf_name, challenges, flat_structure=False):
     root_readme_path = os.path.join(os.getcwd(), ctf_name, "README.md")
     completed = sum(1 for ch in challenges if ch.get("solved_by_me", False))
     total = len(challenges)
@@ -88,11 +88,15 @@ def update_readme(ctf_name, challenges):
     
     categories = {}
     for challenge in challenges:
-        category = challenge.get("category", "Uncategorized")
-        name = challenge.get("name", "Unknown")
+        category = challenge.get("category", "Uncategorized").strip()
+        name = challenge.get("name", "Unknown").strip()
         points = challenge.get("value", 0)
         solved = "✅" if challenge.get("solved_by_me", False) else "❌"
-        challenge_path = f"{category}/{name}/README.md".replace(" ", "%20")
+        
+        if flat_structure:
+            challenge_path = f"{category}. {name}/README.md".replace(" ", "%20")
+        else:
+            challenge_path = f"{category}/{name}/README.md".replace(" ", "%20")
         
         if category not in categories:
             categories[category] = []
@@ -116,11 +120,12 @@ def update_readme(ctf_name, challenges):
         f.write(content)
 
 def main():
-    if len(sys.argv) != 2:
-        print("Usage: python3 crawl.py <ctfname>")
+    if len(sys.argv) not in [2, 3]:
+        print("Usage: python3 generate.py <ctfname> [--flat]")
         sys.exit(1)
     
     ctf_name = sys.argv[1]
+    flat_structure = "--flat" in sys.argv
     base_path = os.path.join(os.getcwd(), ctf_name)
     os.makedirs(base_path, exist_ok=True)
     
@@ -135,13 +140,20 @@ def main():
     # sys.exit(1)
     
     for challenge in challenges:
-        category = challenge.get("category", "uncategorized").replace("/", "_")
-        name = challenge.get("name", "unknown").replace("/", "_")
+        category = challenge.get("category", "uncategorized").replace("/", "_").strip()
+        name = challenge.get("name", "unknown").replace("/", "_").strip()
         challenge_id = challenge.get("id")
         
         print(f"Processing challenge: {name} ({category})")
         
-        challenge_path = os.path.join(base_path, category, name)
+        if flat_structure:
+            # Use category as prefix: category.name
+            folder_name = f"{category}. {name}"
+            challenge_path = os.path.join(base_path, folder_name)
+        else:
+            # Use category as directory
+            challenge_path = os.path.join(base_path, category, name)
+        
         os.makedirs(challenge_path, exist_ok=True)
         
         details = get_challenge_details(challenge_id)
@@ -187,7 +199,7 @@ def main():
         with open(readme_path, "w") as readme_file:
             readme_file.write(readme_content)
     
-    update_readme(ctf_name, challenges)
+    update_readme(ctf_name, challenges, flat_structure)
     
     print(f"CTF challenges saved in: {base_path}")
 

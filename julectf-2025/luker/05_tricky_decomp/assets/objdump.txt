@@ -1,0 +1,169 @@
+
+tricky_decomp:     file format elf32-i386
+
+
+Disassembly of section .text:
+
+08048060 <.text>:
+ 8048060:	e8 d0 01 00 00       	call   0x8048235
+ 8048065:	0f b6 4e 0b          	movzbl 0xb(%esi),%ecx
+ 8048069:	bf 6c 00 00 00       	mov    $0x6c,%edi
+ 804806e:	39 cf                	cmp    %ecx,%edi
+ 8048070:	0f 85 63 02 00 00    	jne    0x80482d9
+ 8048076:	0f b6 4e 12          	movzbl 0x12(%esi),%ecx
+ 804807a:	bf 5f 00 00 00       	mov    $0x5f,%edi
+ 804807f:	39 cf                	cmp    %ecx,%edi
+ 8048081:	0f 85 52 02 00 00    	jne    0x80482d9
+ 8048087:	0f b6 4e 14          	movzbl 0x14(%esi),%ecx
+ 804808b:	bf 65 00 00 00       	mov    $0x65,%edi
+ 8048090:	39 cf                	cmp    %ecx,%edi
+ 8048092:	0f 85 41 02 00 00    	jne    0x80482d9
+ 8048098:	0f b6 4e 11          	movzbl 0x11(%esi),%ecx
+ 804809c:	bf 74 00 00 00       	mov    $0x74,%edi
+ 80480a1:	39 cf                	cmp    %ecx,%edi
+ 80480a3:	0f 85 30 02 00 00    	jne    0x80482d9
+ 80480a9:	0f b6 4e 06          	movzbl 0x6(%esi),%ecx
+ 80480ad:	bf 5f 00 00 00       	mov    $0x5f,%edi
+ 80480b2:	39 cf                	cmp    %ecx,%edi
+ 80480b4:	0f 85 1f 02 00 00    	jne    0x80482d9
+ 80480ba:	0f b6 4e 08          	movzbl 0x8(%esi),%ecx
+ 80480be:	bf 75 00 00 00       	mov    $0x75,%edi
+ 80480c3:	39 cf                	cmp    %ecx,%edi
+ 80480c5:	0f 85 0e 02 00 00    	jne    0x80482d9
+ 80480cb:	0f b6 4e 04          	movzbl 0x4(%esi),%ecx
+ 80480cf:	bf 69 00 00 00       	mov    $0x69,%edi
+ 80480d4:	39 cf                	cmp    %ecx,%edi
+ 80480d6:	0f 85 fd 01 00 00    	jne    0x80482d9
+ 80480dc:	0f b6 4e 0c          	movzbl 0xc(%esi),%ecx
+ 80480e0:	bf 79 00 00 00       	mov    $0x79,%edi
+ 80480e5:	39 cf                	cmp    %ecx,%edi
+ 80480e7:	0f 85 ec 01 00 00    	jne    0x80482d9
+ 80480ed:	0f b6 4e 0a          	movzbl 0xa(%esi),%ecx
+ 80480f1:	bf 65 00 00 00       	mov    $0x65,%edi
+ 80480f6:	39 cf                	cmp    %ecx,%edi
+ 80480f8:	0f 85 db 01 00 00    	jne    0x80482d9
+ 80480fe:	0f b6 4e 05          	movzbl 0x5(%esi),%ecx
+ 8048102:	bf 74 00 00 00       	mov    $0x74,%edi
+ 8048107:	39 cf                	cmp    %ecx,%edi
+ 8048109:	0f 85 ca 01 00 00    	jne    0x80482d9
+ 804810f:	0f b6 4e 18          	movzbl 0x18(%esi),%ecx
+ 8048113:	bf 69 00 00 00       	mov    $0x69,%edi
+ 8048118:	39 cf                	cmp    %ecx,%edi
+ 804811a:	0f 85 b9 01 00 00    	jne    0x80482d9
+ 8048120:	0f b6 4e 1e          	movzbl 0x1e(%esi),%ecx
+ 8048124:	bf 79 00 00 00       	mov    $0x79,%edi
+ 8048129:	39 cf                	cmp    %ecx,%edi
+ 804812b:	0f 85 a8 01 00 00    	jne    0x80482d9
+ 8048131:	0f b6 4e 13          	movzbl 0x13(%esi),%ecx
+ 8048135:	bf 62 00 00 00       	mov    $0x62,%edi
+ 804813a:	39 cf                	cmp    %ecx,%edi
+ 804813c:	0f 85 97 01 00 00    	jne    0x80482d9
+ 8048142:	0f b6 4e 07          	movzbl 0x7(%esi),%ecx
+ 8048146:	bf 73 00 00 00       	mov    $0x73,%edi
+ 804814b:	39 cf                	cmp    %ecx,%edi
+ 804814d:	0f 85 86 01 00 00    	jne    0x80482d9
+ 8048153:	0f b6 4e 1d          	movzbl 0x1d(%esi),%ecx
+ 8048157:	bf 73 00 00 00       	mov    $0x73,%edi
+ 804815c:	39 cf                	cmp    %ecx,%edi
+ 804815e:	0f 85 75 01 00 00    	jne    0x80482d9
+ 8048164:	0f b6 4e 19          	movzbl 0x19(%esi),%ecx
+ 8048168:	bf 73 00 00 00       	mov    $0x73,%edi
+ 804816d:	39 cf                	cmp    %ecx,%edi
+ 804816f:	0f 85 64 01 00 00    	jne    0x80482d9
+ 8048175:	0f b6 4e 0d          	movzbl 0xd(%esi),%ecx
+ 8048179:	bf 5f 00 00 00       	mov    $0x5f,%edi
+ 804817e:	39 cf                	cmp    %ecx,%edi
+ 8048180:	0f 85 53 01 00 00    	jne    0x80482d9
+ 8048186:	0f b6 4e 1b          	movzbl 0x1b(%esi),%ecx
+ 804818a:	bf 65 00 00 00       	mov    $0x65,%edi
+ 804818f:	39 cf                	cmp    %ecx,%edi
+ 8048191:	0f 85 42 01 00 00    	jne    0x80482d9
+ 8048197:	0f b6 4e 10          	movzbl 0x10(%esi),%ecx
+ 804819b:	bf 6e 00 00 00       	mov    $0x6e,%edi
+ 80481a0:	39 cf                	cmp    %ecx,%edi
+ 80481a2:	0f 85 31 01 00 00    	jne    0x80482d9
+ 80481a8:	0f b6 4e 0e          	movzbl 0xe(%esi),%ecx
+ 80481ac:	bf 63 00 00 00       	mov    $0x63,%edi
+ 80481b1:	39 cf                	cmp    %ecx,%edi
+ 80481b3:	0f 85 20 01 00 00    	jne    0x80482d9
+ 80481b9:	0f b6 4e 09          	movzbl 0x9(%esi),%ecx
+ 80481bd:	bf 72 00 00 00       	mov    $0x72,%edi
+ 80481c2:	39 cf                	cmp    %ecx,%edi
+ 80481c4:	0f 85 0f 01 00 00    	jne    0x80482d9
+ 80481ca:	0f b6 4e 1c          	movzbl 0x1c(%esi),%ecx
+ 80481ce:	bf 61 00 00 00       	mov    $0x61,%edi
+ 80481d3:	39 cf                	cmp    %ecx,%edi
+ 80481d5:	0f 85 fe 00 00 00    	jne    0x80482d9
+ 80481db:	0f b6 4e 16          	movzbl 0x16(%esi),%ecx
+ 80481df:	bf 74 00 00 00       	mov    $0x74,%edi
+ 80481e4:	39 cf                	cmp    %ecx,%edi
+ 80481e6:	0f 85 ed 00 00 00    	jne    0x80482d9
+ 80481ec:	0f b6 4e 0f          	movzbl 0xf(%esi),%ecx
+ 80481f0:	bf 61 00 00 00       	mov    $0x61,%edi
+ 80481f5:	39 cf                	cmp    %ecx,%edi
+ 80481f7:	0f 85 dc 00 00 00    	jne    0x80482d9
+ 80481fd:	0f b6 4e 1a          	movzbl 0x1a(%esi),%ecx
+ 8048201:	bf 5f 00 00 00       	mov    $0x5f,%edi
+ 8048206:	39 cf                	cmp    %ecx,%edi
+ 8048208:	0f 85 cb 00 00 00    	jne    0x80482d9
+ 804820e:	0f b6 4e 15          	movzbl 0x15(%esi),%ecx
+ 8048212:	bf 5f 00 00 00       	mov    $0x5f,%edi
+ 8048217:	39 cf                	cmp    %ecx,%edi
+ 8048219:	0f 85 ba 00 00 00    	jne    0x80482d9
+ 804821f:	0f b6 4e 17          	movzbl 0x17(%esi),%ecx
+ 8048223:	bf 68 00 00 00       	mov    $0x68,%edi
+ 8048228:	39 cf                	cmp    %ecx,%edi
+ 804822a:	0f 85 a9 00 00 00    	jne    0x80482d9
+ 8048230:	e9 8c 00 00 00       	jmp    0x80482c1
+ 8048235:	5e                   	pop    %esi
+ 8048236:	83 c6 05             	add    $0x5,%esi
+ 8048239:	b8 04 00 00 00       	mov    $0x4,%eax
+ 804823e:	bb 01 00 00 00       	mov    $0x1,%ebx
+ 8048243:	b9 f8 92 04 08       	mov    $0x80492f8,%ecx
+ 8048248:	ba 3e 00 00 00       	mov    $0x3e,%edx
+ 804824d:	cd 80                	int    $0x80
+ 804824f:	e8 f8 10 00 00       	call   0x804934c
+ 8048254:	b8 03 00 00 00       	mov    $0x3,%eax
+ 8048259:	bb 00 00 00 00       	mov    $0x0,%ebx
+ 804825e:	b9 80 93 04 08       	mov    $0x8049380,%ecx
+ 8048263:	ba 64 00 00 00       	mov    $0x64,%edx
+ 8048268:	cd 80                	int    $0x80
+ 804826a:	83 f8 21             	cmp    $0x21,%eax
+ 804826d:	75 6a                	jne    0x80482d9
+ 804826f:	c6 80 7f 93 04 08 00 	movb   $0x0,0x804937f(%eax)
+ 8048276:	be 80 93 04 08       	mov    $0x8049380,%esi
+ 804827b:	0f b6 0e             	movzbl (%esi),%ecx
+ 804827e:	bf 4a 00 00 00       	mov    $0x4a,%edi
+ 8048283:	39 cf                	cmp    %ecx,%edi
+ 8048285:	75 52                	jne    0x80482d9
+ 8048287:	0f b6 4e 01          	movzbl 0x1(%esi),%ecx
+ 804828b:	bf 55 00 00 00       	mov    $0x55,%edi
+ 8048290:	39 cf                	cmp    %ecx,%edi
+ 8048292:	75 45                	jne    0x80482d9
+ 8048294:	0f b6 4e 02          	movzbl 0x2(%esi),%ecx
+ 8048298:	bf 4c 00 00 00       	mov    $0x4c,%edi
+ 804829d:	39 cf                	cmp    %ecx,%edi
+ 804829f:	75 38                	jne    0x80482d9
+ 80482a1:	0f b6 4e 03          	movzbl 0x3(%esi),%ecx
+ 80482a5:	bf 7b 00 00 00       	mov    $0x7b,%edi
+ 80482aa:	39 cf                	cmp    %ecx,%edi
+ 80482ac:	75 2b                	jne    0x80482d9
+ 80482ae:	0f b6 4c 06 fe       	movzbl -0x2(%esi,%eax,1),%ecx
+ 80482b3:	bf 7d 00 00 00       	mov    $0x7d,%edi
+ 80482b8:	39 cf                	cmp    %ecx,%edi
+ 80482ba:	75 1d                	jne    0x80482d9
+ 80482bc:	e9 a4 fd ff ff       	jmp    0x8048065
+ 80482c1:	b8 04 00 00 00       	mov    $0x4,%eax
+ 80482c6:	bb 01 00 00 00       	mov    $0x1,%ebx
+ 80482cb:	b9 36 93 04 08       	mov    $0x8049336,%ecx
+ 80482d0:	ba 0a 00 00 00       	mov    $0xa,%edx
+ 80482d5:	cd 80                	int    $0x80
+ 80482d7:	eb 16                	jmp    0x80482ef
+ 80482d9:	b8 04 00 00 00       	mov    $0x4,%eax
+ 80482de:	bb 01 00 00 00       	mov    $0x1,%ebx
+ 80482e3:	b9 40 93 04 08       	mov    $0x8049340,%ecx
+ 80482e8:	ba 0c 00 00 00       	mov    $0xc,%edx
+ 80482ed:	cd 80                	int    $0x80
+ 80482ef:	b8 01 00 00 00       	mov    $0x1,%eax
+ 80482f4:	31 db                	xor    %ebx,%ebx
+ 80482f6:	cd 80                	int    $0x80

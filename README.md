@@ -6,6 +6,7 @@ My nickname is usually `Toffe` but in some cases I might be creative or in a tea
 
 | **CTF**                              | **Date** | **Placement** | **Link**                                 |
 |--------------------------------------|:--------:|:-------------:|------------------------------------------|
+| JuleCTF                              | 2025/12  |     1th       | [Link](./julectf-2025)                   |
 | WackAttack                           | 2025/10  |     14th      | [Link](./bsides-krs-badge-2025)          |
 | Bsides Kristiansand Badge            | 2025/05  |     N/A       | [Link](./bsides-krs-badge-2025)          |
 | HelseCTF 2025                        | 2025/02  |     ???       | [Link](./helsectf-2025)                  |

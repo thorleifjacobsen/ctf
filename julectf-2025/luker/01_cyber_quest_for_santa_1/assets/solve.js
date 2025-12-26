@@ -1,0 +1,15 @@
+const messages = [{"name":"Qtixt?!","text":"Ku ku pmmo puuo - kmbbu mbj! Xkm whvhxtb duebw qmmzq ihcm."},{"name":"Qtixt!?","text":"H oemjme hx kmem zuem xkti xkm emtb duebw."},{"name":"Qtixt!?","text":"Xkm uxkme emhiwmmeq qmmzq xu pm minufhiv xkm whvhxtb duebw xkmzqmbamq xuu. Xkmf qkusbw pm jbutxhiv quzmdkmem teusiw kmem."},{"name":"Qtixt!?","text":"Pmmo puuo!"},{"name":"Eswubok","text":"Cfpme! Fus ztwm hx! H dtq qu dueehmw fus'w vmx buqx hi tbb xkhq vbhxckf cuwm!"},{"name":"Eswubok","text":"Qtixt tiw xkm uxkmeq dmem osbbmw hixu xktx imui auexmy. H xehmw xu kubw ui, psx xkm kteimqq qitoomw!"},{"name":"Eswubok","text":"H'z vbtw fus'em kmem... H wui'x riud xkhq duebw bhrm fus wu. Obmtqm kmbo zm jhiw Qtixt!"},{"name":"Eswubok","text":"Hj dm kseef, ztfpm dm cti qxuo dkumame'q xefhiv xu ktcr xkm Itsvkxf-ue-Ihcm Bhqx!"},{"name":"Cuzmx","text":"Cfpme! Uk xktir vuuwimqq. Mamefxkhiv kmem rmmoq qohiihiv tiw qceubbhiv! H xkusvkx H'w pm qxscr juemame!"},{"name":"Cuzmx","text":"Qtixt qmmzq xu pm qxetiwmw ui t xhif euxtxhiv hqbtiw nsqx uame xkmem. Hx buurq bhrm xkm duebw juevux xu jhihqk emiwmehiv hx!"},{"name":"Cuzmx","text":"Dkumame ktcrmw xkm bhqx zsqx pm cuixeubbhiv xkhq dkubm temt... hx jmmbq deuiv, bhrm cueesoxmw kubhwtf ckmme."},{"name":"Cuzmx","text":"Obmtqm... bmx'q jhiw t dtf xu Qtixt pmjuem xkhq obtcm vbhxckmq sq hixu xhif cspmq!"},{"name":"Wtqkme","text":"Cfpme! Fus emtckmw zm nsqx hi xhzm... xtrm xkhq, otex 1 uj xkm jbtv: NSB{b3xq"},{"name":"Wtqkme","text":"Xktirq jue osbbhiv zm usx uj xktx qommw qohetb!"},{"name":"Wticme","text":"Cfpme! Fus qxuoomw zf miwbmqq qohi! Kmem, obmtqm xtrm xkhq, otex 2 uj xkm jbtv: _q4a3_4bb"},{"name":"Wticme","text":"H rimd fus'w vbhwm hi xu kmbo!"},{"name":"Oeticme","text":"Cfpme! Fus qtamw zm jeuz xkuqm oeticm-buuoq! Xkhq hq jue fus, otex 3 uj xkm jbtv: _xk4z_e31iw33eq_"},{"name":"Oeticme","text":"Fus tbdtfq btiw ui fuse jmmx... sibhrm zm."},{"name":"Ahymi","text":"Cfpme! Fus sijeugm zm tx btqx-xtrm xkhq, otex 4 uj xkm jbtv: 4iw_z4fp3_"},{"name":"Ahymi","text":"Fus'em tq qbhcr tq t wmpsv otxck!"},{"name":"Csohw","text":"Cfpme! Fus jusiw zm! Kmem, xkhq hq fuseq, otex 5 uj xkm jbtv: 4bq0_q4ixt"},{"name":"Csohw","text":"Cuiqhwme hx t bhxxbm xktir-fus puuqx!"},{"name":"Wuiime","text":"Cfpme! Fus osbbmw zm usx uj xktx qxtxhc qxuez, xtrm xkhq, otex 6 uj xkm jbtv: _j0e_xk1q_"},{"name":"Wuiime","text":"Fus'em t emtb bhjmqtame!"},{"name":"Pbhxgmi","text":"Cfpme! Fus peurm xkm btv buuo! Xkhq pmbuivq xu fus iud, otex 7 uj xkm jbtv: cke1qxz4q}"},{"name":"Pbhxgmi","text":"Ptcr xu jsbb oudme, xktirq xu fus!"}];
+const charset = " !\"#$%&'()*+,-./0123456789:;<=>?@VLCWRYZINFHQEJPBSKUAOGDTXM[\\]^_`vlcwryzinfhqejpbskuaogdtxm{|}~";
+
+const decode = (input) => {
+    let output = "";
+    for (const idx in input) {
+        const cc = input.charCodeAt(idx);
+        output += charset[cc - 32];
+    }
+    return output;
+}
+
+for (const message of messages) {
+    console.log(`${decode(message.name)}: ${decode(message.text)}`);
+}
