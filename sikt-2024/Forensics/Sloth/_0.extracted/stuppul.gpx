@@ -1,0 +1,98 @@
+<?xml version="1.0"?>
+<gpx version="1.1"
+creator="Viking 1.10 -- http://viking.sf.net/"
+xmlns="http://www.topografix.com/GPX/1/1" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:wptx1="http://www.garmin.com/xmlschemas/WaypointExtension/v1" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v2" xmlns:gpxpx="http://www.garmin.com/xmlschemas/PowerExtension/v1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd http://www.garmin.com/xmlschemas/GpxExtensions/v3 http://www8.garmin.com/xmlschemas/GpxExtensionsv3.xsd http://www.garmin.com/xmlschemas/WaypointExtension/v1 http://www8.garmin.com/xmlschemas/WaypointExtensionv1.xsd http://www.garmin.com/xmlschemas/TrackPointExtension/v2 http://www.garmin.com/xmlschemas/TrackPointExtensionv2.xsd http://www.garmin.com/xmlschemas/PowerExtensionv1.xsd">
+  <name>TrackWaypoint</name>
+  <metadata>
+    <author><name>SiktCTF</name></author>
+    <time>2024-08-14T08:25:17Z</time>
+  </metadata>
+<trk>
+  <name>SiktCTF{}</name>
+  <extensions><gpxx:TrackExtension><gpxx:DisplayColor>Black</gpxx:DisplayColor></gpxx:TrackExtension></extensions>
+  <trkseg>
+  <trkpt lat="63.445754058731794" lon="11.063276473236083">
+  </trkpt>
+  <trkpt lat="63.445216871279" lon="11.063147727203368">
+  </trkpt>
+  <trkpt lat="63.445274427559546" lon="11.06409186477661">
+  </trkpt>
+  <trkpt lat="63.445274427559546" lon="11.06186026687622">
+  </trkpt>
+  <trkpt lat="63.44519768582644" lon="11.062976065826415">
+  </trkpt>
+  <trkpt lat="63.444775602618066" lon="11.062933150482177">
+  </trkpt>
+  <trkpt lat="63.44450700097344" lon="11.062933150482177">
+  </trkpt>
+  <trkpt lat="63.444391885211616" lon="11.063834372711181">
+  </trkpt>
+  <trkpt lat="63.44458374455756" lon="11.064392272186279">
+  </trkpt>
+  <trkpt lat="63.444967459393126" lon="11.064563933563232">
+  </trkpt>
+  <trkpt lat="63.44450700097344" lon="11.064478102874755">
+  </trkpt>
+  <trkpt lat="63.44492908814095" lon="11.064778510284423">
+  </trkpt>
+  <trkpt lat="63.44508257284116" lon="11.065550986480712">
+  </trkpt>
+  <trkpt lat="63.44494827377346" lon="11.066795531463622">
+  </trkpt>
+  <trkpt lat="63.444967459393126" lon="11.067439261627197">
+  </trkpt>
+  <trkpt lat="63.444909902495574" lon="11.066580954742431">
+  </trkpt>
+  <trkpt lat="63.444641302110675" lon="11.066237631988525">
+  </trkpt>
+  <trkpt lat="63.44433432715717" lon="11.066323462677001">
+  </trkpt>
+  <trkpt lat="63.44435351318817" lon="11.067053023529052">
+  </trkpt>
+  <trkpt lat="63.444545372791204" lon="11.067525092315673">
+  </trkpt>
+  <trkpt lat="63.44489071683736" lon="11.067696753692626">
+  </trkpt>
+  <trkpt lat="63.44452618688875" lon="11.06761092300415">
+  </trkpt>
+  <trkpt lat="63.44437269920632" lon="11.067653838348388">
+  </trkpt>
+  <trkpt lat="63.44448781504527" lon="11.068555060577392">
+  </trkpt>
+  <trkpt lat="63.444813974075906" lon="11.068812552642822">
+  </trkpt>
+  <trkpt lat="63.444967459393126" lon="11.069499198150634">
+  </trkpt>
+  <trkpt lat="63.44483315978556" lon="11.070014182281493">
+  </trkpt>
+  <trkpt lat="63.44483315978556" lon="11.068984214019775">
+  </trkpt>
+  <trkpt lat="63.44443025718364" lon="11.068769637298583">
+  </trkpt>
+  <trkpt lat="63.4442192107012" lon="11.069284621429443">
+  </trkpt>
+  <trkpt lat="63.44435351318817" lon="11.070057097625732">
+  </trkpt>
+  <trkpt lat="63.444737231108796" lon="11.071129981231689">
+  </trkpt>
+  <trkpt lat="63.44561976281337" lon="11.07134455795288">
+  </trkpt>
+  <trkpt lat="63.44467967374849" lon="11.071258727264404">
+  </trkpt>
+  <trkpt lat="63.444257582904605" lon="11.071215811920165">
+  </trkpt>
+  <trkpt lat="63.444813974075906" lon="11.071559134674072">
+  </trkpt>
+  <trkpt lat="63.444967459393126" lon="11.07211703414917">
+  </trkpt>
+  <trkpt lat="63.44475641686986" lon="11.071473303985595">
+  </trkpt>
+  <trkpt lat="63.44448781504527" lon="11.071773711395263">
+  </trkpt>
+  <trkpt lat="63.44433432715717" lon="11.072202864837646">
+  </trkpt>
+  <trkpt lat="63.44433432715717" lon="11.072202864837646">
+  </trkpt>
+  </trkseg>
+</trk>
+</gpx>
