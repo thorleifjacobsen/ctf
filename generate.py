@@ -67,7 +67,7 @@ def extract_connection_info(connection_info):
     else:
         return "```\n" + connection_info.strip() + "\n```"
 
-def update_readme(ctf_name, challenges, flat_structure=False):
+def update_readme(ctf_name, challenges, flat_structure=False, calendar=False):
     root_readme_path = os.path.join(os.getcwd(), ctf_name, "README.md")
     completed = sum(1 for ch in challenges if ch.get("solved_by_me", False))
     total = len(challenges)
@@ -86,8 +86,24 @@ def update_readme(ctf_name, challenges, flat_structure=False):
     
     content = f"{top_section}\n\n# Challenges\n\nProgress: {completed}/{total} completed ({total - completed} left)\n\n"
     
+    if calendar:
+        # Advent calendar style: categories are day numbers, list as a numbered list sorted by day
+        def day(ch):
+            cat = ch.get("category", "").strip()
+            return int(cat) if cat.isdigit() else 999
+        for challenge in sorted(challenges, key=day):
+            category = challenge.get("category", "Uncategorized").strip()
+            name = challenge.get("name", "Unknown").strip()
+            solved = "✅" if challenge.get("solved_by_me", False) else "❌"
+            if flat_structure:
+                challenge_path = f"{category}. {name}/README.md".replace(" ", "%20")
+            else:
+                challenge_path = f"{category}/{name}/README.md".replace(" ", "%20")
+            content += f"{(category + '.').ljust(3)} {solved} [{name}](./{challenge_path})\n"
+        content += "\n"
+
     categories = {}
-    for challenge in challenges:
+    for challenge in ([] if calendar else challenges):
         category = challenge.get("category", "Uncategorized").strip()
         name = challenge.get("name", "Unknown").strip()
         points = challenge.get("value", 0)
@@ -120,12 +136,13 @@ def update_readme(ctf_name, challenges, flat_structure=False):
         f.write(content)
 
 def main():
-    if len(sys.argv) not in [2, 3]:
-        print("Usage: python3 generate.py <ctfname> [--flat]")
+    if len(sys.argv) < 2 or sys.argv[1].startswith("-"):
+        print("Usage: python3 generate.py <ctfname> [--flat] [--calendar] [-n]")
         sys.exit(1)
     
     ctf_name = sys.argv[1]
     flat_structure = "--flat" in sys.argv
+    calendar = "--calendar" in sys.argv
     base_path = os.path.join(os.getcwd(), ctf_name)
     os.makedirs(base_path, exist_ok=True)
     
@@ -199,7 +216,7 @@ def main():
         with open(readme_path, "w") as readme_file:
             readme_file.write(readme_content)
     
-    update_readme(ctf_name, challenges, flat_structure)
+    update_readme(ctf_name, challenges, flat_structure, calendar)
     
     print(f"CTF challenges saved in: {base_path}")
 
