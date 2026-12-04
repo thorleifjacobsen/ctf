@@ -10,7 +10,7 @@ These are the challenges I solved and wrote up, the team solved more.
 
 - ✅ [Fun SQL](./web%20-%20Fun%20SQL/README.md)
 - ✅ [GoGoGo!](./web%20-%20GoGoGo!/README.md)
-- ✅ [GoGoGo! (revenge)](./web%20-%20GoGoGo!%20(revenge)/README.md)
+- ✅ [GoGoGo! (revenge)](./web%20-%20GoGoGo!%20%28revenge%29/README.md)
 - ✅ [Love Letter](./web%20-%20Love%20Letter/README.md)
 - ✅ [Stylish](./web%20-%20Stylish/README.md)
 
